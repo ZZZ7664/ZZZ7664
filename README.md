@@ -11,5 +11,5 @@
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=ZZZ7664&theme=dark-smoky&locale=zh_Hans&date_format=%5BY.%5Dn.j" width="495" alt="GitHub Streak" />&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
+  <img src="https://streak-stats.demolab.com?user=ZZZ7664&hide_border=true&background=151515&stroke=303030&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ffffff&sideLabels=9f9f9f&dates=9f9f9f&locale=zh_Hans&date_format=%5BY.%5Dn.j" width="495" alt="GitHub Streak" />&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
 </p>

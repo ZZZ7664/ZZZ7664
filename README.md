@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  • 状态：learning...&emsp;&emsp;&emsp;<img align="middle" src="https://github-readme-stats.vercel.app/api?username=ZZZ7664&theme=dark" width="467" alt="Zayne's GitHub Stats" />
+  • Status：learning...&emsp;&emsp;&emsp;<img align="middle" src="https://github-readme-stats.vercel.app/api?username=ZZZ7664&theme=dark" width="467" alt="Zayne's GitHub Stats" />
 </p>
 
 <p align="center">
